@@ -371,8 +371,8 @@ export const translations: Record<Language, TranslationDictionary> = {
           title: 'Ingeniería en Sistemas Computacionales',
           institution: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
           description:
-            'Formación académica universitaria con bases en ingeniería de software, arquitectura de sistemas, diseño y normalización de bases de datos relacionales, estructuras de datos, programación orientada a objetos y redes de computadoras.',
-          tags: ['Ingeniería de Software', 'Bases de Datos', 'Estructuras de Datos', 'Redes'],
+            'Formación académica universitaria con bases en ingeniería de software, arquitectura de sistemas, diseño y normalización de bases de datos relacionales, estructuras de datos, programación orientada a objetos, graficación por computadora (C# y C++) y redes.',
+          tags: ['Ingeniería de Software', 'Bases de Datos', 'C# & C++ (Graficación)', 'Redes'],
         },
       ],
       pillarsEyebrow: 'Criterio Profesional',
@@ -733,8 +733,8 @@ export const translations: Record<Language, TranslationDictionary> = {
           title: 'B.S. in Computer Systems Engineering',
           institution: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
           description:
-            'University engineering program focused on software engineering, systems architecture, relational database normalization, data structures, object-oriented programming, and computer networks.',
-          tags: ['Software Engineering', 'Databases', 'Data Structures', 'Networking'],
+            'University engineering program focused on software engineering, systems architecture, relational database normalization, data structures, object-oriented programming, computer graphics (C# & C++), and computer networks.',
+          tags: ['Software Engineering', 'Databases', 'C# & C++ (Graphics)', 'Networking'],
         },
       ],
       pillarsEyebrow: 'Engineering Standards',

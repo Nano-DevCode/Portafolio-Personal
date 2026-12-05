@@ -43,6 +43,7 @@ const skillCategories: SkillCategory[] = [
       { name: 'Node.js', isPrimary: true },
       { name: 'Laravel (PHP)', isPrimary: true },
       { name: 'Python', isPrimary: true },
+      { name: 'C# & C++' },
       { name: 'APIs REST (JSON / XML)', isPrimary: true },
       { name: 'Arquitectura APX / ASO' },
       { name: 'TypeORM / Prisma / JDBC' },
