@@ -31,6 +31,20 @@
       box-sizing: border-box;
     }
 
+    .page-1 {
+      min-height: 261mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .page-2 {
+      min-height: 261mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
     .page-break {
       page-break-after: always;
       break-after: page;
@@ -312,7 +326,7 @@
 <body>
 
   <!-- ==================== PÁGINA 1 ==================== -->
-  <div class="page page-break">
+  <div class="page page-1 page-break">
     <!-- HEADER -->
     <header class="header">
       <div class="header-top">
@@ -428,32 +442,55 @@
       </div>
     </section>
 
-    <!-- EDUCACIÓN & IDIOMAS -->
-    <section class="section" style="margin-bottom: 0;">
-      <div class="section-header">
-        <span class="section-icon"></span>
-        <h2 class="section-title">Educación &amp; Idiomas</h2>
-      </div>
-      <div class="two-cols" style="margin-top: 0; align-items: start;">
-        <div class="edu-item" style="margin-bottom: 0;">
+    <!-- EDUCACIÓN, IDIOMAS & CERTIFICACIONES -->
+    <div class="two-cols" style="margin-top: 2px; margin-bottom: 0; align-items: start;">
+      <!-- EDUCACIÓN & IDIOMAS -->
+      <section class="section" style="margin-bottom: 0;">
+        <div class="section-header">
+          <span class="section-icon"></span>
+          <h2 class="section-title">Educación &amp; Idiomas</h2>
+        </div>
+        <div class="edu-item">
           <div class="edu-degree">Ingeniería en Sistemas Computacionales</div>
           <div class="edu-school">Instituto Tecnológico de Oaxaca (TecNM / ITO)</div>
           <div class="item-date">2021 — 2025 • Egresado (Titulación en trámite • Residencia concluida)</div>
-        </div>
-        <div>
-          <p class="edu-details" style="margin-top: 0;">
-            Formación académica en ingeniería de software, arquitectura de sistemas, bases de datos relacionales, estructuras de datos, programación orientada a objetos y redes de computadoras.
+          <p class="edu-details">
+            Formación académica en ingeniería de software, arquitectura de sistemas, bases de datos relacionales, estructuras de datos, POO y redes.
           </p>
-          <div class="edu-details" style="margin-top: 4px; padding-top: 4px; border-top: 1px solid #e2e8f0;">
-            <strong>Idiomas:</strong> Español (Nativo) <span class="dot" style="color:#0284c7;">•</span> Inglés — B1/B2 | Lectura y documentación técnica.
-          </div>
         </div>
-      </div>
-    </section>
+        <div class="edu-details" style="margin-top: 4px; padding-top: 4px; border-top: 1px solid #e2e8f0;">
+          <strong>Idiomas:</strong> Español (Nativo) <span class="dot" style="color:#0284c7;">•</span> Inglés — B1/B2 | Lectura y documentación técnica.
+        </div>
+      </section>
+
+      <!-- CERTIFICACIONES VERIFICABLES -->
+      <section class="section" style="margin-bottom: 0;">
+        <div class="section-header">
+          <span class="section-icon"></span>
+          <h2 class="section-title">Certificaciones Verificables (Credly)</h2>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">Google Cloud Computing Foundations Certificate</div>
+          <div class="cert-issuer">Google Cloud • <a href="https://www.credly.com/badges/afaf62b7-8fc9-4cda-9aad-3985f43ceedf" target="_blank">Credly: afaf62b7</a> • 2026</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">AWS Cloud Quest: Solutions Architect &amp; Cloud Practitioner</div>
+          <div class="cert-issuer">AWS • <a href="https://www.credly.com/badges/9af9ebae-f80f-4715-b45c-fe28959f5d5b" target="_blank">Credly: 9af9ebae</a> / <a href="https://www.credly.com/badges/701bebc0-59c0-41dd-859f-31cba8bda9d3" target="_blank">701bebc0</a> • 2026</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">Google Cloud: Security, Infrastructure &amp; Data/ML/AI</div>
+          <div class="cert-issuer">Google Cloud • <a href="https://www.credly.com/badges/88ab965e-b827-4dca-8677-2348e83fc7a3" target="_blank">88ab965e</a> / <a href="https://www.credly.com/badges/57991d00-75e9-4186-88bc-c7c9762812dc" target="_blank">57991d00</a> / <a href="https://www.credly.com/badges/27ff4f8b-150c-4153-a2bb-36c2cb18d2c5" target="_blank">27ff4f8b</a> • 2026</div>
+        </div>
+        <div class="cert-item" style="margin-bottom: 0;">
+          <div class="cert-title">+10 Insignias Google Cloud &amp; Curso IA TecNM</div>
+          <div class="cert-issuer">Terraform IaC, Compute, Storage, Gemini GenAI, Dataplex • INFOTEC • 2026</div>
+        </div>
+      </section>
+    </div>
   </div>
 
   <!-- ==================== PÁGINA 2 ==================== -->
-  <div class="page">
+  <div class="page page-2">
     <div class="page-header-mini">
       <span><strong>Manuel Eduardo Santiago Feria</strong> — CV Profesional</span>
       <span>mayka708.ms@gmail.com • <a href="https://portfolio.nano-service.com/">portfolio.nano-service.com</a></span>
@@ -574,31 +611,25 @@
           </li>
         </ul>
       </div>
-    </section>
 
-    <!-- CERTIFICACIONES VERIFICABLES -->
-    <section class="section" style="margin-top: 6px; margin-bottom: 0;">
-      <div class="section-header">
-        <span class="section-icon"></span>
-        <h2 class="section-title">Certificaciones Verificables (Credly &amp; TecNM)</h2>
-      </div>
-      <div class="certs-grid">
-        <div class="cert-item">
-          <div class="cert-title">Google Cloud Computing Foundations Certificate</div>
-          <div class="cert-issuer">Google Cloud • <a href="https://www.credly.com/badges/afaf62b7-8fc9-4cda-9aad-3985f43ceedf" target="_blank">Credly: afaf62b7</a> • 2026</div>
+      <!-- PROYECTO 5: MESA DE AYUDA FRONTEND -->
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Sistema de Mesa de Ayuda e Inventario TI — Cliente Web en Tiempo Real</span>
+          <span class="item-date">2025</span>
         </div>
-        <div class="cert-item">
-          <div class="cert-title">AWS Cloud Quest: Solutions Architect &amp; Cloud Practitioner</div>
-          <div class="cert-issuer">Amazon Web Services (AWS) • <a href="https://www.credly.com/badges/9af9ebae-f80f-4715-b45c-fe28959f5d5b" target="_blank">Credly: 9af9ebae</a> / <a href="https://www.credly.com/badges/701bebc0-59c0-41dd-859f-31cba8bda9d3" target="_blank">701bebc0</a> • 2026</div>
+        <div class="item-subtitle">Interfaz Reactiva para Monitoreo de Incidencias Técnicas e Inventario TI (ITO)</div>
+        <div class="tech-badges">
+          React <span class="dot">•</span> TypeScript <span class="dot">•</span> TanStack Query <span class="dot">•</span> Socket.io <span class="dot">•</span> Tailwind CSS <span class="dot">•</span> Zustand <span class="dot">•</span> Vite
         </div>
-        <div class="cert-item">
-          <div class="cert-title">Google Cloud: Security, Infrastructure &amp; Data/ML/AI</div>
-          <div class="cert-issuer">Google Cloud • <a href="https://www.credly.com/badges/88ab965e-b827-4dca-8677-2348e83fc7a3" target="_blank">88ab965e</a> / <a href="https://www.credly.com/badges/57991d00-75e9-4186-88bc-c7c9762812dc" target="_blank">57991d00</a> / <a href="https://www.credly.com/badges/27ff4f8b-150c-4153-a2bb-36c2cb18d2c5" target="_blank">27ff4f8b</a> • 2026</div>
-        </div>
-        <div class="cert-item">
-          <div class="cert-title">+10 Insignias Técnicas Google Cloud &amp; Curso IA TecNM</div>
-          <div class="cert-issuer">Terraform IaC, Compute, Storage, Gemini GenAI, Networking, Dataplex • INFOTEC / TecNM • 2026</div>
-        </div>
+        <ul class="bullet-list">
+          <li class="bullet-item">
+            <strong>Sincronización en Tiempo Real (Zero-Polling):</strong> Conecté el cliente React a WebSockets con Socket.io e invalidación reactiva de caché en TanStack Query, reflejando cambios en tickets y asignaciones al instante.
+          </li>
+          <li class="bullet-item">
+            <strong>Visor de Auditoría JSON Diff &amp; Seguridad de Sesión:</strong> Desarrollé comparador visual de cambios en tickets/activos, interceptores Axios para manejo de sesiones concurrentes, paleta de comandos (<code>Ctrl+K</code>) e internacionalización (<code>i18next</code>).
+          </li>
+        </ul>
       </div>
     </section>
   </div>
