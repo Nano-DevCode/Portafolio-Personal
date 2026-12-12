@@ -288,7 +288,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     },
     hero: {
       badge: 'Software Engineer | Backend & Full-Stack Developer',
-      headlinePrefix: 'Egresado de Ingeniería en Sistemas Computacionales',
+      headlinePrefix: 'Ingeniero en Sistemas Computacionales',
       headlineHighlight: 'enfocado en Backend y Full-Stack',
       subtitle:
         'Desarrollo aplicaciones web y APIs con enfoque en código mantenible, buenas prácticas y soluciones orientadas a necesidades reales.',
@@ -313,11 +313,11 @@ export const translations: Record<Language, TranslationDictionary> = {
       badge: 'Perfil Profesional & Trayectoria',
       title: 'Sobre Mí',
       subtitle:
-        'Egresado de Ingeniería en Sistemas Computacionales enfocado en Backend y Full-Stack. Construyo software funcional con APIs REST, bases de datos relacionales, pruebas automatizadas y despliegue con Docker.',
+        'Ingeniero en Sistemas Computacionales enfocado en Backend y Full-Stack. Construyo software funcional con APIs REST, bases de datos relacionales, pruebas automatizadas y despliegue con Docker.',
       availabilityBadge: 'Disponible • Oaxaca, México • 100% Remoto / Presencial solo en Oaxaca',
-      bio1Part1: 'Egresado de Ingeniería en Sistemas Computacionales por el ',
+      bio1Part1: 'Ingeniero en Sistemas Computacionales por el ',
       bio1School: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
-      bio1Part2: ', con residencia profesional concluida y titulación en trámite.',
+      bio1Part2: ', enfocado en el diseño e implementación de soluciones de software confiables y mantenibles.',
       bio2Part1:
         'Cuento con experiencia comprobable desarrollando sistemas web institucionales y proyectos independientes, especializándome en backend con ',
       bio2Bold1: 'NestJS, Java (Spring Boot), Node.js y Laravel',
@@ -335,7 +335,7 @@ export const translations: Record<Language, TranslationDictionary> = {
         school: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
         description:
           'Formación universitaria en arquitectura de software, bases de datos relacionales, estructuras de datos, POO y redes.',
-        status: 'Egresado • Titulación en trámite',
+        status: 'Oaxaca, México • TecNM',
         languagesLabel: 'Inglés:',
         languagesValue: 'B1/B2 (Documentación técnica)',
       },
@@ -650,7 +650,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     },
     hero: {
       badge: 'Software Engineer | Backend & Full-Stack Developer',
-      headlinePrefix: 'Computer Systems Engineering Graduate',
+      headlinePrefix: 'Computer Systems Engineer',
       headlineHighlight: 'focused on Backend & Full-Stack',
       subtitle:
         'I build web applications and REST APIs focused on maintainable code, engineering best practices, and real-world business solutions.',
@@ -675,11 +675,11 @@ export const translations: Record<Language, TranslationDictionary> = {
       badge: 'Professional Profile & Background',
       title: 'About Me',
       subtitle:
-        'Computer Systems Engineering graduate focused on Backend and Full-Stack development. I build reliable software with REST APIs, relational databases, automated testing, and Docker.',
+        'Computer Systems Engineer focused on Backend and Full-Stack development. I build reliable software with REST APIs, relational databases, automated testing, and Docker.',
       availabilityBadge: 'Available • Oaxaca, Mexico • 100% Remote / Local On-Site Only',
-      bio1Part1: 'Computer Systems Engineering graduate from the ',
+      bio1Part1: 'Computer Systems Engineer from the ',
       bio1School: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
-      bio1Part2: ', with professional residency completed and degree in progress.',
+      bio1Part2: ', focused on designing and building reliable, maintainable software solutions.',
       bio2Part1:
         'I have hands-on experience building institutional web systems and independent engineering projects, specializing in backend development with ',
       bio2Bold1: 'NestJS, Java (Spring Boot), Node.js, and Laravel',
@@ -697,7 +697,7 @@ export const translations: Record<Language, TranslationDictionary> = {
         school: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
         description:
           'University degree covering software engineering, systems architecture, relational database design, data structures, OOP, and networking.',
-        status: 'Graduate • Degree in progress',
+        status: 'Oaxaca, Mexico • TecNM',
         languagesLabel: 'English:',
         languagesValue: 'B1/B2 (Technical documentation)',
       },
