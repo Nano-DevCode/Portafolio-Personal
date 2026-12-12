@@ -257,7 +257,7 @@ export const translations: Record<Language, TranslationDictionary> = {
         certifications: 'Certificaciones',
         contact: 'Contacto',
       },
-      roleSubtitle: 'Backend & Full-Stack Developer',
+      roleSubtitle: 'Software Engineer | Full-Stack',
       available: 'Disponible',
       availableMobile: 'Disponible para proyectos',
       switchToLight: 'Cambiar a modo claro',
@@ -287,9 +287,9 @@ export const translations: Record<Language, TranslationDictionary> = {
       footerVerified: 'Verificado 2026',
     },
     hero: {
-      badge: 'Software Engineer | Backend & Full-Stack Developer',
+      badge: 'Software Engineer | Full-Stack Developer',
       headlinePrefix: 'Ingeniero en Sistemas Computacionales',
-      headlineHighlight: 'enfocado en Backend y Full-Stack',
+      headlineHighlight: 'y Desarrollador Full-Stack',
       subtitle:
         'Desarrollo aplicaciones web y APIs con enfoque en código mantenible, buenas prácticas y soluciones orientadas a necesidades reales.',
       exploreProjects: 'Explorar Proyectos',
@@ -313,7 +313,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       badge: 'Perfil Profesional & Trayectoria',
       title: 'Sobre Mí',
       subtitle:
-        'Ingeniero en Sistemas Computacionales enfocado en Backend y Full-Stack. Construyo software funcional con APIs REST, bases de datos relacionales, pruebas automatizadas y despliegue con Docker.',
+        'Ingeniero en Sistemas Computacionales y Desarrollador Full-Stack. Construyo software funcional con APIs REST, bases de datos relacionales, pruebas automatizadas y despliegue con Docker.',
       availabilityBadge: 'Disponible • Oaxaca, México • 100% Remoto / Presencial solo en Oaxaca',
       bio1Part1: 'Ingeniero en Sistemas Computacionales por el ',
       bio1School: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
@@ -352,10 +352,10 @@ export const translations: Record<Language, TranslationDictionary> = {
         },
         {
           period: '2024 — Presente',
-          title: 'Desarrollador Backend & Full-Stack — Proyectos de Ingeniería',
+          title: 'Desarrollador Full-Stack — Proyectos de Ingeniería',
           institution: 'Nano-DevCode • Proyectos de Código Abierto',
           description:
-            'Desarrollo de sistemas backend y full-stack: motor transaccional bancario con Java 25 y Spring Boot bajo arquitectura BBVA APX/ASO (SPEI con bloqueo FOR UPDATE, CEP XML, batch Control-M y 27 pruebas JUnit 5), plataforma SaaS empresarial con NestJS/Prisma (627 pruebas Jest), punto de venta con visión artificial (YOLOv8 97.1% mAP@50) y CMS en Laravel (44 pruebas Pest).',
+            'Desarrollo de sistemas full-stack y APIs: motor transaccional bancario con Java 25 y Spring Boot bajo arquitectura BBVA APX/ASO (SPEI con bloqueo FOR UPDATE, CEP XML, batch Control-M y 27 pruebas JUnit 5), plataforma SaaS empresarial con NestJS/Prisma (627 pruebas Jest), punto de venta con visión artificial (YOLOv8 97.1% mAP@50) y CMS en Laravel (44 pruebas Pest).',
           tags: ['Java / Spring Boot', 'Arquitectura APX/ASO', 'NestJS', 'YOLOv8', 'Laravel'],
         },
         {
@@ -619,7 +619,7 @@ export const translations: Record<Language, TranslationDictionary> = {
         certifications: 'Certifications',
         contact: 'Contact',
       },
-      roleSubtitle: 'Backend & Full-Stack Developer',
+      roleSubtitle: 'Software Engineer | Full-Stack',
       available: 'Available',
       availableMobile: 'Available for opportunities',
       switchToLight: 'Switch to light mode',
@@ -649,9 +649,9 @@ export const translations: Record<Language, TranslationDictionary> = {
       footerVerified: 'Verified 2026',
     },
     hero: {
-      badge: 'Software Engineer | Backend & Full-Stack Developer',
+      badge: 'Software Engineer | Full-Stack Developer',
       headlinePrefix: 'Computer Systems Engineer',
-      headlineHighlight: 'focused on Backend & Full-Stack',
+      headlineHighlight: '& Full-Stack Developer',
       subtitle:
         'I build web applications and REST APIs focused on maintainable code, engineering best practices, and real-world business solutions.',
       exploreProjects: 'Explore Projects',
@@ -675,7 +675,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       badge: 'Professional Profile & Background',
       title: 'About Me',
       subtitle:
-        'Computer Systems Engineer focused on Backend and Full-Stack development. I build reliable software with REST APIs, relational databases, automated testing, and Docker.',
+        'Computer Systems Engineer and Full-Stack Developer. I build reliable software with REST APIs, relational databases, automated testing, and Docker.',
       availabilityBadge: 'Available • Oaxaca, Mexico • 100% Remote / Local On-Site Only',
       bio1Part1: 'Computer Systems Engineer from the ',
       bio1School: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
@@ -714,10 +714,10 @@ export const translations: Record<Language, TranslationDictionary> = {
         },
         {
           period: '2024 — Present',
-          title: 'Backend & Full-Stack Developer — Engineering Projects',
+          title: 'Full-Stack Developer — Engineering Projects',
           institution: 'Nano-DevCode • Open Source Projects',
           description:
-            'Built backend and full-stack systems: a Java 25 & Spring Boot banking core simulator under BBVA APX/ASO architecture (SPEI with SELECT FOR UPDATE, CEP XML, Control-M batch, and 27 JUnit 5 tests), an enterprise SaaS platform with NestJS/Prisma (627 Jest tests), a computer-vision POS (YOLOv8 97.1% mAP@50), and a Laravel CMS (44 Pest tests).',
+            'Built full-stack systems and APIs: a Java 25 & Spring Boot banking core simulator under BBVA APX/ASO architecture (SPEI with SELECT FOR UPDATE, CEP XML, Control-M batch, and 27 JUnit 5 tests), an enterprise SaaS platform with NestJS/Prisma (627 Jest tests), a computer-vision POS (YOLOv8 97.1% mAP@50), and a Laravel CMS (44 Pest tests).',
           tags: ['Java / Spring Boot', 'APX/ASO Architecture', 'NestJS', 'YOLOv8', 'Laravel'],
         },
         {
