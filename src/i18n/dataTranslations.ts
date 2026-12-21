@@ -95,7 +95,7 @@ const projectTranslationsEn: Record<string, ProjectTranslation> = {
       'SPEI transfers with pessimistic database row locking (SELECT ... FOR UPDATE) and X-Idempotency-Key validation to prevent duplicate charges',
       'Electronic Payment Receipt (CEP Banxico) generation in XML format and Control-M style nightly interest batch job (NightlyBatchTrx)',
       'SPEI event publishing (KafkaEventLib) with automatic bank account PII masking in logs and payloads',
-      '27 automated JUnit 5 tests across 7 test classes with JaCoCo coverage and architectural governance reflection tests (ArchitectureGovernanceTest)',
+      '27 automated tests across 7 test classes with JUnit 5, Mockito (@Mock / @InjectMocks), JaCoCo coverage, and architectural governance reflection tests',
       'Declarative Jenkinsfile pipeline with SonarQube Quality Gate, non-root ZGC multi-stage Dockerfile, and Red Hat OpenShift manifests',
     ],
     technicalDetails: {
@@ -243,7 +243,7 @@ const tagNameTranslationsEn: Record<string, string> = {
   'Jest (627 pruebas / 119 suites)': 'Jest (627 tests / 119 suites)',
   'Arquitectura BBVA APX / ASO': 'BBVA APX / ASO Architecture',
   'Spring JDBC / SQL (Modo Oracle)': 'Spring JDBC / SQL (Oracle Mode)',
-  'JUnit 5 & JaCoCo (27 pruebas)': 'JUnit 5 & JaCoCo (27 tests)',
+  'JUnit 5, Mockito & JaCoCo (27 pruebas)': 'JUnit 5, Mockito & JaCoCo (27 tests)',
 };
 
 export function getLocalizedProject(project: Project, language: Language): Project {

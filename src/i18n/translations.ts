@@ -300,13 +300,13 @@ export const translations: Record<Language, TranslationDictionary> = {
           'APIs REST con NestJS, Java (Spring Boot) y Laravel, arquitectura modular y tipado estricto.',
         databaseTitle: 'Bases de Datos & Caché',
         databaseDesc:
-          'Modelado relacional con PostgreSQL, SQL (Oracle Mode) y MySQL, transacciones explícitas y caché con Redis.',
+          'Modelado relacional con PostgreSQL, MySQL, Oracle SQL y MS SQL Server, transacciones ACID y caché en memoria con Redis.',
         containersTitle: 'Contenedores & Despliegue',
         containersDesc:
           'Empaquetado Docker multi-stage con imágenes Distroless non-root, OpenShift, Nginx y entornos Linux.',
         testingTitle: 'Testing & Control de Concurrencia',
         testingDesc:
-          '1,625+ pruebas en Jest, JUnit 5 / JaCoCo en Java, 44 pruebas en Pest y control de concurrencia ACID.',
+          '1,696 pruebas automatizadas: Jest (1,625), JUnit 5 + Mockito + JaCoCo en Java (27) y Pest PHP (44).',
       },
     },
     about: {
@@ -344,7 +344,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       milestones: [
         {
           period: '2025 — 2026',
-          title: 'Backend Developer — Residencia Profesional',
+          title: 'Full-Stack Developer (Enfoque Backend) — Residencia Profesional',
           institution: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
           description:
             'Diseño y desarrollo de la arquitectura backend para el sistema de soporte técnico e inventario tecnológico del ITO. Implementado con NestJS, PostgreSQL, Redis, MinIO S3 y Docker, respaldado por una suite de 998 pruebas automatizadas organizadas en 143 suites (Jest).',
@@ -388,15 +388,15 @@ export const translations: Record<Language, TranslationDictionary> = {
         },
         {
           title: 'Bases de Datos & Consistencia',
-          badge: 'PostgreSQL · SQL · Redis',
+          badge: 'PostgreSQL · Oracle · MS SQL',
           description:
-            'Transacciones explícitas con QueryRunner o Spring @Transactional, bloqueo pesimista/optimista para evitar conflictos y caché en memoria con Redis.',
+            'Modelado en PostgreSQL, MySQL, Oracle SQL y MS SQL Server con transacciones explícitas, bloqueo pesimista/optimista y caché en Redis.',
         },
         {
           title: 'Testing Automatizado & Calidad',
-          badge: '1,650+ Pruebas Verificadas',
+          badge: '1,696 Pruebas Verificadas',
           description:
-            '1,625 pruebas en Jest, 27 pruebas con JUnit 5 / JaCoCo en Java y 44 pruebas con 116 aserciones en Pest PHP. Código comprobado para evitar regresiones.',
+            '1,625 pruebas en Jest, 27 pruebas con JUnit 5, Mockito y JaCoCo en Java, y 44 pruebas en Pest PHP para evitar regresiones.',
         },
         {
           title: 'Contenedores & Despliegue',
@@ -448,10 +448,10 @@ export const translations: Record<Language, TranslationDictionary> = {
         },
         testing: {
           title: 'Testing & Calidad de Código',
-          badge: '1,650+ Pruebas Automatizadas',
+          badge: '1,696 Pruebas Automatizadas',
           description:
-            'Pruebas unitarias y de integración para garantizar que las reglas de negocio, endpoints y transacciones funcionen sin regresiones.',
-          practicalFocus: '1,625 pruebas Jest en NestJS, JUnit 5 / JaCoCo en Java y Pest PHP en Laravel',
+            'Pruebas unitarias y de integración con mocks y cobertura para garantizar que reglas de negocio, endpoints y transacciones funcionen sin regresiones.',
+          practicalFocus: '1,625 pruebas Jest, JUnit 5 + Mockito + JaCoCo en Java y Pest PHP en Laravel',
           tabLabel: 'Testing',
         },
         ai: {
@@ -467,7 +467,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       bannerTitle: 'Compromiso con el Código Defendible & Buenas Prácticas',
       bannerDesc:
         'Cada habilidad técnica mostrada está respaldada por proyectos públicos con código abierto, suites de pruebas automatizadas o acreditaciones oficiales.',
-      bannerTags: ['TypeScript & Java', 'Docker Distroless', '1,650+ Tests'],
+      bannerTags: ['TypeScript & Java', 'Docker Distroless', '1,696 Tests'],
     },
     projects: {
       badge: 'Casos de Estudio & Código Real',
@@ -662,13 +662,13 @@ export const translations: Record<Language, TranslationDictionary> = {
           'REST APIs with NestJS, Java (Spring Boot), and Laravel using modular layers and strict typing.',
         databaseTitle: 'Databases & Caching',
         databaseDesc:
-          'Relational modeling with PostgreSQL, SQL (Oracle Mode), and MySQL, explicit transactions, and Redis caching.',
+          'Relational modeling with PostgreSQL, MySQL, Oracle SQL, and MS SQL Server, ACID transactions, and Redis caching.',
         containersTitle: 'Containers & Deployment',
         containersDesc:
           'Multi-stage Docker builds with non-root Distroless images, OpenShift, Nginx reverse proxy, and Linux.',
         testingTitle: 'Testing & Concurrency Control',
         testingDesc:
-          '1,625+ Jest tests, JUnit 5 / JaCoCo in Java, 44 Pest PHP tests, and ACID concurrency safeguards.',
+          '1,696 automated tests: Jest (1,625), JUnit 5 + Mockito + JaCoCo in Java (27), and Pest PHP (44).',
       },
     },
     about: {
@@ -706,7 +706,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       milestones: [
         {
           period: '2025 — 2026',
-          title: 'Backend Developer — Professional Residency',
+          title: 'Full-Stack Developer (Backend-Focused) — Professional Residency',
           institution: 'Instituto Tecnológico de Oaxaca (TecNM / ITO)',
           description:
             'Designed and developed the backend architecture for ITO’s IT support helpdesk and asset inventory system. Built with NestJS, PostgreSQL, Redis, MinIO S3, and Docker, backed by 998 automated tests across 143 Jest suites.',
@@ -750,15 +750,15 @@ export const translations: Record<Language, TranslationDictionary> = {
         },
         {
           title: 'Databases & Consistency',
-          badge: 'PostgreSQL · SQL · Redis',
+          badge: 'PostgreSQL · Oracle · MS SQL',
           description:
-            'Explicit transactions via QueryRunner or Spring @Transactional, pessimistic/optimistic locking to prevent race conditions, and Redis caching.',
+            'Relational modeling across PostgreSQL, MySQL, Oracle SQL, and MS SQL Server with explicit transactions, row locking, and Redis caching.',
         },
         {
           title: 'Automated Testing & Quality',
-          badge: '1,650+ Verified Tests',
+          badge: '1,696 Verified Tests',
           description:
-            '1,625 Jest tests, 27 JUnit 5 / JaCoCo tests in Java, and 44 Pest PHP tests (116 assertions). Tested code to prevent regressions.',
+            '1,625 Jest tests, 27 JUnit 5, Mockito & JaCoCo tests in Java, and 44 Pest PHP tests (116 assertions) to prevent regressions.',
         },
         {
           title: 'Containers & Deployment',
@@ -810,10 +810,10 @@ export const translations: Record<Language, TranslationDictionary> = {
         },
         testing: {
           title: 'Testing & Code Quality',
-          badge: '1,650+ Automated Tests',
+          badge: '1,696 Automated Tests',
           description:
-            'Unit and integration testing to guarantee business rules, API endpoints, and transactions run without regressions.',
-          practicalFocus: '1,625 Jest tests in NestJS, JUnit 5 / JaCoCo in Java, and Pest PHP in Laravel',
+            'Unit and integration testing with mocks and code coverage to guarantee business rules, endpoints, and transactions run without regressions.',
+          practicalFocus: '1,625 Jest tests, JUnit 5 + Mockito + JaCoCo in Java, and Pest PHP in Laravel',
           tabLabel: 'Testing',
         },
         ai: {
@@ -829,16 +829,15 @@ export const translations: Record<Language, TranslationDictionary> = {
         'APIs REST (JSON / XML)': 'REST APIs (JSON / XML)',
         'Arquitectura APX / ASO': 'APX / ASO Architecture',
         'Redis (Caché & Rate Limiting)': 'Redis (Cache & Rate Limiting)',
-        'Concurrencia Optimista': 'Optimistic Concurrency',
+        'Transacciones ACID & Bloqueo SQL': 'ACID Transactions & SQL Locking',
         'Jest (1,625 pruebas en NestJS)': 'Jest (1,625 NestJS tests)',
         'Pest PHP (44 pruebas / 116 aserciones)': 'Pest PHP (44 tests / 116 assertions)',
-        'Pruebas Unitarias & E2E': 'Unit & E2E Testing',
-        'Mocks & Reflexión Arquitectónica': 'Mocks & Architectural Reflection',
+        'Pruebas Unitarias & Integración': 'Unit & Integration Testing',
       },
       bannerTitle: 'Commitment to Defensible Code & Engineering Best Practices',
       bannerDesc:
         'Every technical skill listed is backed by public open-source repositories, automated test suites, or verified cloud credentials.',
-      bannerTags: ['TypeScript & Java', 'Distroless Docker', '1,650+ Tests'],
+      bannerTags: ['TypeScript & Java', 'Distroless Docker', '1,696 Tests'],
     },
     projects: {
       badge: 'Case Studies & Real Code',

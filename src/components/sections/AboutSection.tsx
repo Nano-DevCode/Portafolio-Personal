@@ -113,7 +113,7 @@ export const AboutSection: React.FC = () => {
                   <span className="text-[11px] text-zinc-500 dark:text-zinc-400">{t.about.metrics.residency}</span>
                 </div>
                 <div className="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200/60 dark:border-zinc-800">
-                  <span className="block text-base font-bold text-emerald-600 dark:text-emerald-400 font-mono">1,650+</span>
+                  <span className="block text-base font-bold text-emerald-600 dark:text-emerald-400 font-mono">1,696</span>
                   <span className="text-[11px] text-zinc-500 dark:text-zinc-400">{t.about.metrics.tests}</span>
                 </div>
                 <div className="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200/60 dark:border-zinc-800">

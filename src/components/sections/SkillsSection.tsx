@@ -45,8 +45,9 @@ const skillCategories: SkillCategory[] = [
       { name: 'Python', isPrimary: true },
       { name: 'C# & C++' },
       { name: 'APIs REST (JSON / XML)', isPrimary: true },
+      { name: 'Spring AOP / JDBC / Validation' },
       { name: 'Arquitectura APX / ASO' },
-      { name: 'TypeORM / Prisma / JDBC' },
+      { name: 'OpenAPI / Swagger' },
       { name: 'WebSockets (Socket.io)' }
     ]
   },
@@ -76,10 +77,12 @@ const skillCategories: SkillCategory[] = [
     skills: [
       { name: 'PostgreSQL', isPrimary: true },
       { name: 'MySQL', isPrimary: true },
+      { name: 'Oracle SQL', isPrimary: true },
+      { name: 'MS SQL Server', isPrimary: true },
       { name: 'Redis (Caché & Rate Limiting)', isPrimary: true },
-      { name: 'TypeORM QueryRunner', isPrimary: true },
-      { name: 'Concurrencia Optimista' },
-      { name: 'SQLite' }
+      { name: 'TypeORM / Prisma / JDBC', isPrimary: true },
+      { name: 'Transacciones ACID & Bloqueo SQL' },
+      { name: 'SQLite / H2' }
     ]
   },
   {
@@ -107,11 +110,11 @@ const skillCategories: SkillCategory[] = [
     iconColor: 'bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/20',
     skills: [
       { name: 'Jest (1,625 pruebas en NestJS)', isPrimary: true },
-      { name: 'JUnit 5 & JaCoCo (Java)', isPrimary: true },
+      { name: 'JUnit 5, Mockito & JaCoCo', isPrimary: true },
       { name: 'Pest PHP (44 pruebas / 116 aserciones)', isPrimary: true },
-      { name: 'Pruebas Unitarias & E2E', isPrimary: true },
+      { name: 'Supertest & Postman', isPrimary: true },
       { name: 'SonarQube Quality Gate', isPrimary: true },
-      { name: 'Mocks & Reflexión Arquitectónica' }
+      { name: 'Pruebas Unitarias & Integración' }
     ]
   },
   {

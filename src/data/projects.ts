@@ -166,7 +166,7 @@ export const projects: Project[] = [
       'Transferencias SPEI con bloqueo pesimista en base de datos (SELECT ... FOR UPDATE) y validación de cabecera X-Idempotency-Key para prevenir cobros duplicados',
       'Generación de Comprobantes Electrónicos de Pago (CEP Banxico) en formato XML y proceso batch nocturno de cálculo de intereses (Control-M NightlyBatchTrx)',
       'Publicación de eventos de movimientos SPEI (KafkaEventLib) con enmascaramiento automático de cuentas bancarias (PII Masking) en logs y payloads',
-      'Suite de 27 pruebas automatizadas en 7 clases de prueba con JUnit 5, cobertura JaCoCo y pruebas de gobierno arquitectónico por reflexión (ArchitectureGovernanceTest)',
+      'Suite de 27 pruebas automatizadas en 7 clases con JUnit 5, Mockito (@Mock / @InjectMocks), cobertura JaCoCo y pruebas de gobierno arquitectónico por reflexión',
       'Pipeline declarativo Jenkinsfile con Quality Gate en SonarQube, Dockerfile multi-stage con ZGC non-root y manifiestos para Red Hat OpenShift'
     ],
     tags: [
@@ -176,7 +176,7 @@ export const projects: Project[] = [
       { name: 'Spring JDBC / SQL (Modo Oracle)', category: 'database' },
       { name: 'Spring AOP / ThreadLocal Advices', category: 'backend' },
       { name: 'REST JSON & CEP XML', category: 'backend' },
-      { name: 'JUnit 5 & JaCoCo (27 pruebas)', category: 'backend' },
+      { name: 'JUnit 5, Mockito & JaCoCo (27 pruebas)', category: 'backend' },
       { name: 'Maven', category: 'devops' },
       { name: 'Jenkins & SonarQube', category: 'devops' },
       { name: 'OpenShift & Docker', category: 'devops' }
