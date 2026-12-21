@@ -119,6 +119,17 @@ export interface TranslationDictionary {
       }
     >;
     skillNameOverrides: Record<string, string>;
+    softSkills: {
+      tabLabel: string;
+      eyebrow: string;
+      title: string;
+      subtitle: string;
+      items: Array<{
+        title: string;
+        tag: string;
+        description: string;
+      }>;
+    };
     bannerTitle: string;
     bannerDesc: string;
     bannerTags: string[];
@@ -407,10 +418,10 @@ export const translations: Record<Language, TranslationDictionary> = {
       ],
     },
     skills: {
-      badge: 'Stack Tecnológico Verificable',
-      title: 'Habilidades Técnicas',
+      badge: 'Stack Tecnológico & Competencias',
+      title: 'Habilidades Técnicas y Blandas',
       subtitle:
-        'Tecnologías y herramientas aplicadas directamente en desarrollo backend, bases de datos relacionales, interfaces reactivas y pruebas automatizadas.',
+        'Tecnologías aplicadas en desarrollo full-stack, bases de datos y pruebas automatizadas, complementadas con habilidades interpersonales para colaborar eficazmente.',
       filterLabel: 'Filtrar área:',
       filterAll: 'Todas',
       categories: {
@@ -464,6 +475,51 @@ export const translations: Record<Language, TranslationDictionary> = {
         },
       },
       skillNameOverrides: {},
+      softSkills: {
+        tabLabel: 'Soft Skills',
+        eyebrow: 'Competencias Interpersonales & Trabajo Colaborativo',
+        title: 'Habilidades Blandas (Soft Skills)',
+        subtitle:
+          'Cómo colaboro con equipos técnicos y áreas de negocio para entregar soluciones claras, a tiempo y fáciles de mantener.',
+        items: [
+          {
+            title: 'Resolución de Problemas & Pensamiento Analítico',
+            tag: 'Análisis',
+            description:
+              'Desglose estructurado de requerimientos complejos, identificación de causas raíz ante fallos y diseño de soluciones prácticas antes de codificar.',
+          },
+          {
+            title: 'Comunicación Efectiva',
+            tag: 'Claridad',
+            description:
+              'Facilidad para explicar decisiones técnicas en lenguaje sencillo a usuarios finales, clientes o perfiles no técnicos, además de documentar procesos.',
+          },
+          {
+            title: 'Trabajo en Equipo & Metodologías Ágiles',
+            tag: 'Scrum / Colaboración',
+            description:
+              'Colaboración activa en equipos multidisciplinarios, participación en ceremonias Scrum, revisiones de código constructivas y apoyo continuo.',
+          },
+          {
+            title: 'Autogestión & Trabajo Remoto',
+            tag: 'Responsabilidad',
+            description:
+              'Organización autónoma de prioridades, entregas puntuales, comunicación asíncrona oportuna y compromiso con los objetivos del proyecto.',
+          },
+          {
+            title: 'Atención al Detalle & Orientación a Calidad',
+            tag: 'Precisión',
+            description:
+              'Cuidado en la experiencia del usuario, validación de escenarios límite, protección de datos y verificación mediante pruebas antes de entregar.',
+          },
+          {
+            title: 'Aprendizaje Continuo & Adaptabilidad',
+            tag: 'Evolución',
+            description:
+              'Rápida adopción de nuevos lenguajes, estándares corporativos (como arquitectura bancaria APX o nube AWS/GCP) y retroalimentación del equipo.',
+          },
+        ],
+      },
       bannerTitle: 'Compromiso con el Código Defendible & Buenas Prácticas',
       bannerDesc:
         'Cada habilidad técnica mostrada está respaldada por proyectos públicos con código abierto, suites de pruebas automatizadas o acreditaciones oficiales.',
@@ -769,10 +825,10 @@ export const translations: Record<Language, TranslationDictionary> = {
       ],
     },
     skills: {
-      badge: 'Verifiable Tech Stack',
-      title: 'Technical Skills',
+      badge: 'Tech Stack & Core Competencies',
+      title: 'Technical & Soft Skills',
       subtitle:
-        'Technologies and tools applied directly in backend engineering, relational databases, reactive frontends, and automated testing.',
+        'Technologies applied across full-stack systems, relational databases, and automated testing, paired with interpersonal skills for effective team collaboration.',
       filterLabel: 'Filter area:',
       filterAll: 'All',
       categories: {
@@ -838,6 +894,51 @@ export const translations: Record<Language, TranslationDictionary> = {
       bannerDesc:
         'Every technical skill listed is backed by public open-source repositories, automated test suites, or verified cloud credentials.',
       bannerTags: ['TypeScript & Java', 'Distroless Docker', '1,696 Tests'],
+      softSkills: {
+        tabLabel: 'Soft Skills',
+        eyebrow: 'Interpersonal Competencies & Team Collaboration',
+        title: 'Soft Skills & Professional Competencies',
+        subtitle:
+          'How I collaborate with engineering teams and business stakeholders to deliver clear, timely, and maintainable solutions.',
+        items: [
+          {
+            title: 'Problem Solving & Analytical Thinking',
+            tag: 'Analysis',
+            description:
+              'Structured breakdown of complex requirements, root-cause diagnosis during incidents, and practical solution design before coding.',
+          },
+          {
+            title: 'Effective Communication',
+            tag: 'Clarity',
+            description:
+              'Translating technical concepts into clear language for end users, clients, and non-technical stakeholders, alongside clear documentation.',
+          },
+          {
+            title: 'Teamwork & Agile Collaboration',
+            tag: 'Scrum / Teamwork',
+            description:
+              'Active collaboration across multidisciplinary teams, participating in Scrum ceremonies, constructive code reviews, and knowledge sharing.',
+          },
+          {
+            title: 'Self-Management & Remote Work',
+            tag: 'Ownership',
+            description:
+              'Autonomous task prioritization, reliable on-time delivery, clear asynchronous communication, and ownership of assigned goals.',
+          },
+          {
+            title: 'Attention to Detail & Quality Focus',
+            tag: 'Precision',
+            description:
+              'Careful attention to user experience, edge-case validation, data protection, and thorough automated testing prior to release.',
+          },
+          {
+            title: 'Continuous Learning & Adaptability',
+            tag: 'Growth',
+            description:
+              'Fast adoption of new languages, enterprise architectures (such as banking APX standards or AWS/GCP cloud), and team feedback.',
+          },
+        ],
+      },
     },
     projects: {
       badge: 'Case Studies & Real Code',

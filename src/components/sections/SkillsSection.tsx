@@ -9,7 +9,13 @@ import {
   Filter,
   CheckCircle2,
   Cpu,
-  Zap
+  Zap,
+  Users,
+  Lightbulb,
+  MessageSquare,
+  Target,
+  Clock,
+  TrendingUp
 } from 'lucide-react';
 import { useLanguage } from '../../context/language-context';
 
@@ -134,14 +140,26 @@ const skillCategories: SkillCategory[] = [
   }
 ];
 
+const softSkillIcons = [
+  <Lightbulb key="problem-solving" className="w-4 h-4 text-amber-600 dark:text-amber-400" />,
+  <MessageSquare key="communication" className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />,
+  <Users key="teamwork" className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />,
+  <Clock key="remote" className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />,
+  <Target key="detail" className="w-4 h-4 text-rose-600 dark:text-rose-400" />,
+  <TrendingUp key="learning" className="w-4 h-4 text-sky-600 dark:text-sky-400" />,
+];
+
 export const SkillsSection: React.FC = () => {
   const { t } = useLanguage();
   const [activeTab, setActiveTab] = useState<string>('all');
 
   const filteredCategories = useMemo(() => {
     if (activeTab === 'all') return skillCategories;
+    if (activeTab === 'soft') return [];
     return skillCategories.filter((c) => c.id === activeTab);
   }, [activeTab]);
+
+  const showSoftSkills = activeTab === 'all' || activeTab === 'soft';
 
   return (
     <section id="habilidades" className="py-24 relative border-t border-zinc-200 dark:border-zinc-900 bg-zinc-50/60 dark:bg-zinc-950/40 transition-colors scroll-mt-12">
@@ -189,9 +207,21 @@ export const SkillsSection: React.FC = () => {
               {t.skills.categories[cat.id].tabLabel}
             </button>
           ))}
+          <button
+            onClick={() => setActiveTab('soft')}
+            className={`text-xs px-3.5 py-1.5 rounded-full font-medium transition-colors cursor-pointer shrink-0 inline-flex items-center gap-1.5 ${
+              activeTab === 'soft'
+                ? 'bg-cyan-500 text-zinc-950 font-semibold shadow-sm'
+                : 'bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white border border-zinc-200 dark:border-zinc-800'
+            }`}
+          >
+            <Users className="w-3.5 h-3.5" />
+            {t.skills.softSkills.tabLabel}
+          </button>
         </div>
 
         {/* Categories Grid (Balanced 3x2 on Desktop, 2x3 on Tablet) */}
+        {filteredCategories.length > 0 && (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredCategories.map((category) => {
             const catMeta = t.skills.categories[category.id];
@@ -251,6 +281,50 @@ export const SkillsSection: React.FC = () => {
             );
           })}
         </div>
+        )}
+
+        {/* Habilidades Blandas (Soft Skills) */}
+        {showSoftSkills && (
+          <div className={filteredCategories.length > 0 ? 'mt-16 pt-12 border-t border-zinc-200 dark:border-zinc-800/80' : ''}>
+            <div className="text-center max-w-2xl mx-auto mb-10">
+              <span className="text-xs font-mono font-semibold uppercase tracking-wider text-cyan-600 dark:text-cyan-400">
+                {t.skills.softSkills.eyebrow}
+              </span>
+              <h3 className="text-2xl font-bold text-zinc-900 dark:text-white mt-1">
+                {t.skills.softSkills.title}
+              </h3>
+              <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 mt-2 leading-relaxed">
+                {t.skills.softSkills.subtitle}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+              {t.skills.softSkills.items.map((item, idx) => (
+                <div
+                  key={item.title}
+                  className="p-5 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white/90 dark:bg-zinc-900/60 hover:border-cyan-500/40 dark:hover:border-cyan-500/30 transition-all duration-300 shadow-2xs flex flex-col justify-between"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2 mb-3">
+                      <div className="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-800 border border-zinc-200/80 dark:border-zinc-700">
+                        {softSkillIcons[idx]}
+                      </div>
+                      <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-700">
+                        {item.tag}
+                      </span>
+                    </div>
+                    <h4 className="text-sm font-bold text-zinc-900 dark:text-zinc-100">
+                      {item.title}
+                    </h4>
+                    <p className="text-xs text-zinc-600 dark:text-zinc-400 mt-2 leading-relaxed">
+                      {item.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Banner de Garantía Técnica y Buenas Prácticas */}
         <div className="mt-14 p-6 sm:p-7 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white/80 dark:bg-zinc-900/50 flex flex-col md:flex-row items-start md:items-center justify-between gap-5 shadow-2xs">
