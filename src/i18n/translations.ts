@@ -101,6 +101,16 @@ export interface TranslationDictionary {
       badge: string;
       description: string;
     }>;
+    aiWorkflow: {
+      eyebrow: string;
+      title: string;
+      subtitle: string;
+      steps: Array<{
+        title: string;
+        badge: string;
+        description: string;
+      }>;
+    };
   };
   skills: {
     badge: string;
@@ -416,6 +426,32 @@ export const translations: Record<Language, TranslationDictionary> = {
             'Empaquetado multi-stage con Docker (imágenes Distroless y ejecución non-root), Jenkins, OpenShift, proxy inverso Nginx y servidores Linux.',
         },
       ],
+      aiWorkflow: {
+        eyebrow: 'Productividad con Criterio Técnico',
+        title: 'Flujo de Ingeniería Asistida por IA (Control Humano)',
+        subtitle:
+          'Uso herramientas agénticas como multiplicador de velocidad sin ceder el control de la arquitectura, la seguridad ni la calidad del código.',
+        steps: [
+          {
+            title: '1. Especificación & Reglas Previas',
+            badge: 'Spec-Driven',
+            description:
+              'Defino contratos de API, modelos de datos, reglas de arquitectura y criterios de aceptación antes de delegar scaffolding, boilerplate o casos de prueba repetitivos.',
+          },
+          {
+            title: '2. Control Humano en Decisiones Críticas',
+            badge: 'Human-in-the-Loop',
+            description:
+              'Mantengo bajo decisión humana el modelado relacional, manejo de transacciones, autenticación (2FA / RBAC), validaciones de negocio y protección de datos sensibles.',
+          },
+          {
+            title: '3. Auditoría Crítica & Validación Real',
+            badge: 'Revisión + Tests',
+            description:
+              'Reviso y rechazo código generado con consultas ineficientes (N+1), condiciones de carrera o fugas de permisos, validando cada cambio con pruebas automatizadas.',
+          },
+        ],
+      },
     },
     skills: {
       badge: 'Stack Tecnológico & Competencias',
@@ -453,8 +489,8 @@ export const translations: Record<Language, TranslationDictionary> = {
           title: 'DevOps, Cloud & Servidores',
           badge: 'Infraestructura & Contenedores',
           description:
-            'Empaquetado en contenedores ligeros y seguros, aprovisionamiento de infraestructura y administración de entornos Linux.',
-          practicalFocus: 'Docker multi-stage Distroless non-root, OpenShift e IaC con Terraform',
+            'Empaquetado en contenedores ligeros y seguros, aprovisionamiento con Terraform y patrones portables hacia servicios administrados en Google Cloud y AWS.',
+          practicalFocus: 'Docker → Cloud Run / OpenShift · PostgreSQL → Cloud SQL · S3 → Cloud Storage · Colas → Pub/Sub',
           tabLabel: 'DevOps',
         },
         testing: {
@@ -823,6 +859,32 @@ export const translations: Record<Language, TranslationDictionary> = {
             'Multi-stage Docker builds (non-root Distroless images), Jenkins pipelines, OpenShift manifests, Nginx reverse proxy, and Linux servers.',
         },
       ],
+      aiWorkflow: {
+        eyebrow: 'Engineering Velocity with Technical Judgment',
+        title: 'AI-Assisted Engineering Workflow (Human-in-the-Loop)',
+        subtitle:
+          'I use agentic coding tools as a productivity multiplier while keeping full human ownership over architecture, security, and code quality.',
+        steps: [
+          {
+            title: '1. Spec-Driven Context & Rules',
+            badge: 'Spec-Driven',
+            description:
+              'I define API contracts, data models, architectural boundaries, and acceptance criteria before delegating scaffolding, boilerplate, or repetitive test cases.',
+          },
+          {
+            title: '2. Human Ownership of Critical Layers',
+            badge: 'Human-in-the-Loop',
+            description:
+              'I keep relational modeling, database transactions, authentication (2FA / RBAC), business rules, and sensitive-data protection strictly under human control.',
+          },
+          {
+            title: '3. Critical Audit & Automated Verification',
+            badge: 'Review + Tests',
+            description:
+              'I actively review and reject generated code with N+1 queries, race conditions, or weak validations, verifying every change through automated test suites.',
+          },
+        ],
+      },
     },
     skills: {
       badge: 'Tech Stack & Core Competencies',
@@ -860,8 +922,8 @@ export const translations: Record<Language, TranslationDictionary> = {
           title: 'DevOps, Cloud & Servers',
           badge: 'Infrastructure & Containers',
           description:
-            'Lightweight secure container packaging, infrastructure provisioning, CI/CD pipelines, and Linux administration.',
-          practicalFocus: 'Multi-stage non-root Distroless Docker, OpenShift, and Terraform IaC',
+            'Lightweight secure container packaging, Terraform provisioning, and cloud-portable patterns mapped to managed Google Cloud and AWS services.',
+          practicalFocus: 'Docker → Cloud Run / OpenShift · PostgreSQL → Cloud SQL · S3 → Cloud Storage · Queues → Pub/Sub',
           tabLabel: 'DevOps',
         },
         testing: {

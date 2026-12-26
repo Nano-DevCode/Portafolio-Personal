@@ -12,7 +12,10 @@ import {
   Container,
   Briefcase,
   Layers,
-  MapPin
+  MapPin,
+  Bot,
+  SlidersHorizontal,
+  SearchCheck
 } from 'lucide-react';
 import { Button } from '../ui/Button';
 import { CvDownloadDropdown } from '../ui/CvDownloadDropdown';
@@ -30,6 +33,12 @@ const pillarIcons = [
   <Database key="p-db" className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
   <ShieldCheck key="p-shield" className="w-5 h-5 text-amber-600 dark:text-amber-400" />,
   <Container key="p-container" className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />,
+];
+
+const aiWorkflowIcons = [
+  <SlidersHorizontal key="ai-spec" className="w-5 h-5 text-cyan-600 dark:text-cyan-400" />,
+  <Bot key="ai-human" className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />,
+  <SearchCheck key="ai-audit" className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
 ];
 
 export const AboutSection: React.FC = () => {
@@ -277,6 +286,47 @@ export const AboutSection: React.FC = () => {
                   </h4>
                   <p className="text-xs text-zinc-600 dark:text-zinc-400 mt-2 leading-relaxed">
                     {strength.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Bloque Compacto: Flujo de Ingeniería Asistida por IA (Control Humano) */}
+        <div className="mt-14 pt-12 border-t border-zinc-200 dark:border-zinc-800/80">
+          <div className="text-center max-w-2xl mx-auto mb-9">
+            <span className="text-xs font-mono font-semibold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+              {t.about.aiWorkflow.eyebrow}
+            </span>
+            <h3 className="text-2xl font-bold text-zinc-900 dark:text-white mt-1">
+              {t.about.aiWorkflow.title}
+            </h3>
+            <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 mt-2 leading-relaxed">
+              {t.about.aiWorkflow.subtitle}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            {t.about.aiWorkflow.steps.map((step, idx) => (
+              <div
+                key={step.title}
+                className="p-5 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-gradient-to-b from-indigo-500/5 via-white to-white dark:from-indigo-500/10 dark:via-zinc-900/60 dark:to-zinc-900/50 hover:border-indigo-400/50 dark:hover:border-indigo-500/40 transition-all duration-300 shadow-2xs flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-3.5">
+                    <div className="p-2.5 rounded-xl bg-zinc-100 dark:bg-zinc-800 border border-zinc-200/80 dark:border-zinc-700">
+                      {aiWorkflowIcons[idx]}
+                    </div>
+                    <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+                      {step.badge}
+                    </span>
+                  </div>
+                  <h4 className="text-sm font-bold text-zinc-900 dark:text-zinc-100">
+                    {step.title}
+                  </h4>
+                  <p className="text-xs text-zinc-600 dark:text-zinc-400 mt-2 leading-relaxed">
+                    {step.description}
                   </p>
                 </div>
               </div>
